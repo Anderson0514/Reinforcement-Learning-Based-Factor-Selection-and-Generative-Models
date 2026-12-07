@@ -1,0 +1,4 @@
+model,validation_mse
+xgb_depth3,0.7806481268813585
+xgb_depth2,1.0166482600537337
+ridge,1.1171751378718622

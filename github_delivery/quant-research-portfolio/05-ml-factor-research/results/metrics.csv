@@ -1,0 +1,2 @@
+selected,selected_test_mse,ridge_test_mse,pca_train_variance_3,ipca_train_mse
+xgb_depth3,0.7443875322130092,1.0519177393801769,0.5283219405196415,0.03694587687370422
