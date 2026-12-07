@@ -1,7 +1,0 @@
-text,label,published_at,available_at,prediction,sentiment
-Profit growth improves,positive,2024-01-10 00:00:00+00:00,2024-01-10 02:00:00+00:00,positive,0.24854305444070451
-Demand falls and loss widens,negative,2024-01-11 00:00:00+00:00,2024-01-11 02:00:00+00:00,negative,-0.21527907562270687
-Board meeting date announced,neutral,2024-01-12 00:00:00+00:00,2024-01-12 02:00:00+00:00,neutral,-0.003950068532227263
-Strong profit and revenue growth,positive,2024-01-13 00:00:00+00:00,2024-01-13 02:00:00+00:00,positive,0.23149421306606177
-Weak revenue and earnings decline,negative,2024-01-14 00:00:00+00:00,2024-01-14 02:00:00+00:00,negative,-0.06375619387474801
-Quarterly filing scheduled,neutral,2024-01-15 00:00:00+00:00,2024-01-15 02:00:00+00:00,neutral,-0.004690455669611182
