@@ -1,0 +1,4 @@
+name,train_ic,validation_ic,test_ic,steps
+generated_001,-0.04084533757896766,0.05449329227982934,-4.708270138598092e-06,"[{'operator': 'rank', 'data': 'alpha_073'}, {'operator': 'tsmax_5', 'data': None}]"
+generated_002,-0.029666757391607186,0.04625668449197861,-0.07552521008403364,"[{'operator': 'tsmin_5', 'data': 'alpha_002'}, {'operator': 'prod_20', 'data': None}, {'operator': 'std_3', 'data': None}]"
+generated_003,-0.015859284890426754,0.027914438502673795,0.04942226890756301,"[{'operator': 'std_3', 'data': 'alpha_024'}, {'operator': 'mean_3', 'data': None}, {'operator': 'prod_5', 'data': None}]"
